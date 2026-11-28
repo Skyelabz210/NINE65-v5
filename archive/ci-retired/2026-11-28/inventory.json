@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-28",
+  "repository": "Skyelabz210/NINE65-v5",
+  "source_commit": "8051fbe41b5d412340961c81fd799499b7b29651",
+  "source_branch": "main",
+  "owner_instruction": "Retire CI; preserve only the named NINE65_v7 floating-point detection step.",
+  "definitions": [
+    {
+      "original_path": ".github/workflows/ci.yml",
+      "archive_path": "archive/ci-retired/2026-11-28/github-workflows/ci.yml",
+      "blob_sha": "bf7ce3129a2093b0005cf2b24c3164012b42494d",
+      "retained_float_step": false
+    }
+  ]
+}
